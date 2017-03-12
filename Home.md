@@ -4,5 +4,5 @@
 
 ### Overview
 
-* [Powershell commands repository](http:/home)  
+* [Powershell commands repository](https://github.com/Fr3db3rt/hello-world/wiki/repository)  
 

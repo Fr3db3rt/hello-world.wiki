@@ -5,4 +5,8 @@
 or  
     `gcim Win32_OperatingSystem | select Caption,Version,OSArchitecture,InstallDate | fl`
 
+* ...  
+    `Get-ItemProperty HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\* |  Select-Object DisplayName, DisplayVersion, Publisher, InstallDate | Format-Table –AutoSize`  
+
+
 ...

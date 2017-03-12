@@ -54,5 +54,4 @@
                 $regKey.Close()
                 $reg.Close()
                 Return $verCheck
-              }`   
-
+              }  

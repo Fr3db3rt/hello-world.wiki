@@ -11,7 +11,7 @@
       $regKey = $reg.OpenSubKey($regSearch)
       If ($regKey) { [array]$keyVal = $regKey.GetSubKeyNames() }
       }
-      Catch { Return $null }
+      Catch { Return $null }` 
   
     $found = $false
     If (($regKey) -and ($keyVal.Count -gt 0)) {

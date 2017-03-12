@@ -2,16 +2,16 @@
 
     `$regSearch = 'Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall'  
 
-Function Win32_Product
-{
+    Function Win32_Product
+    {
     Param ([string]$serverName, [string]$displayName)
     Try
-    {
-        $reg = [Microsoft.Win32.RegistryKey]::OpenRemoteBaseKey('LocalMachine', $serverName)
-        $regKey = $reg.OpenSubKey($regSearch)
-        If ($regKey) { [array]$keyVal = $regKey.GetSubKeyNames() }
-    }
-    Catch { Return $null }
+      {
+      $reg = [Microsoft.Win32.RegistryKey]::OpenRemoteBaseKey('LocalMachine', $serverName)
+      $regKey = $reg.OpenSubKey($regSearch)
+      If ($regKey) { [array]$keyVal = $regKey.GetSubKeyNames() }
+      }
+      Catch { Return $null }
   
     $found = $false
     If (($regKey) -and ($keyVal.Count -gt 0)) {

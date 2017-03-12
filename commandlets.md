@@ -11,7 +11,7 @@ Function Win32_Product
         If ($regKey) { [array]$keyVal = $regKey.GetSubKeyNames() }
     }
     Catch { Return $null }
-
+  
     $found = $false
     If (($regKey) -and ($keyVal.Count -gt 0)) {
         ForEach ($app In $keyVal) {

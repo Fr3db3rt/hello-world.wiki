@@ -1,8 +1,8 @@
 `Win32_Product -serverName $env:computername -displayName 'zip'`  
 
-    `$regSearch = 'Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall'`  
+`$regSearch = 'Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall'`  
 
-    Function Win32_Product
+`    Function Win32_Product
     {
     Param ([string]$serverName, [string]$displayName)
     Try

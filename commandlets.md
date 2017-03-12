@@ -18,40 +18,40 @@
           {
           Return $null
           }  
-          $found = $false
-          If (($regKey) -and ($keyVal.Count -gt 0)) 
+        $found = $false
+        If (($regKey) -and ($keyVal.Count -gt 0)) 
+        {
+        ForEach ($app In $keyVal)
           {
-          ForEach ($app In $keyVal)
+          $appKey = $regKey.OpenSubKey($app).GetValue('DisplayName')
+          If ($appKey -like ('*' + $displayName + '*'))
             {
-            $appKey = $regKey.OpenSubKey($app).GetValue('DisplayName')
-            If ($appKey -like ('*' + $displayName + '*'))
+            $found = $true
+            [string]$verCheck = $regKey.OpenSubKey($app).GetValue('DisplayVersion')
+            If (-not $verCheck)
               {
-              $found = $true
-              [string]$verCheck = $regKey.OpenSubKey($app).GetValue('DisplayVersion')
-              If (-not $verCheck)
-                {
-                $verCheck = '0.1'
-                }
+              $verCheck = '0.1'
               }
             }
-            If ($found -eq $false)
+          }
+          If ($found -eq $false)
+            {
+            If ($regSearch -like '*Wow6432Node*') 
               {
-              If ($regSearch -like '*Wow6432Node*') 
-                {
-                $regSearch = $regSearch.Replace('Wow6432Node', '')
-                $verCheck = Win32_Product -serverName $serverName -displayName $displayName
-                }
-                Else
-                  {
-                  $verCheck = $null
-                  }
-                }
+              $regSearch = $regSearch.Replace('Wow6432Node', '')
+              $verCheck = Win32_Product -serverName $serverName -displayName $displayName
               }
               Else
                 {
                 $verCheck = $null
                 }
-                $regKey.Close()
-                $reg.Close()
-                Return $verCheck
-              }  
+            }
+        }
+        Else
+          {
+          $verCheck = $null
+          }
+          $regKey.Close()
+          $reg.Close()
+          Return $verCheck
+      }  

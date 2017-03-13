@@ -1,5 +1,5 @@
 
-`
+
     Win32_Product -serverName $env:computername -displayName 'zip'  
 
     $regSearch = 'Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall'  
@@ -57,4 +57,4 @@
           $reg.Close()
           Return $verCheck
       }  
-`
+

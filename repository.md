@@ -10,10 +10,10 @@ or
 or  
     `Get-ItemProperty HKLM:\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall\* | Select-Object DisplayName, DisplayVersion, Publisher, InstallDate | Format-Table –AutoSize`  
 
-* ...  
+* Show WLAN Passphrases  
     `netsh.exe wlan show profiles name=’*’ key=clear`  
 
-* Get some BIOS details
+* Get some BIOS details  
     `Get-WmiObject win32_bios`  
 or  
     `Get-WmiObject win32_bios -computername SV-DC`

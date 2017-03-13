@@ -13,9 +13,9 @@ or
 * ...  
     `netsh.exe wlan show profiles name=’*’ key=clear`  
 
-* ...  
+* Get some BIOS details
     `Get-WmiObject win32_bios`  
-or
+or  
     `Get-WmiObject win32_bios -computername SV-DC`
 
 ...

@@ -15,5 +15,7 @@ or
 
 * ...  
     `Get-WmiObject win32_bios`  
+or
+    `Get-WmiObject win32_bios -computername SV-DC`
 
 ...

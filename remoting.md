@@ -43,7 +43,7 @@
 
 ## Access full PowerShell sessions on remote Windows systems.  
 
-`Enter-PSSession -ComputerName win-srv2016temp`
+`Enter-PSSession -ComputerName COMPUTER`
 
     - It’s similar to SSH for accessing remote terminals on other operating systems.  
 

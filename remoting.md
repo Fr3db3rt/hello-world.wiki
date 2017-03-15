@@ -40,5 +40,12 @@
     If the command completes successfully, you’ll see information about the remote computer’s WinRM service in the window.  
     If the command fails, you’ll see an error message instead.  
 
+
+## Access full PowerShell sessions on remote Windows systems.  
+
+`Enter-PSSession -ComputerName win-srv2016temp`
+
+    - It’s similar to SSH for accessing remote terminals on other operating systems.  
+
 * [PowerShell remoting-troubleshooting](https://github.com/Fr3db3rt/hello-world/wiki/remoting-troubleshooting) 
 

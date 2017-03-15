@@ -1,6 +1,10 @@
 # Troubleshoot Powershell Remoting
 
-## Check Proxy settings!!!
+## Check Proxy settings  
+
+`netsh winhttp show proxy`
+
+* **_Achtung, die Verbindung läuft über HTTP(S)!_**
 
 ## TrustedHosts abfragen
 

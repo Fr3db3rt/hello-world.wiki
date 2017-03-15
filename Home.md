@@ -9,3 +9,6 @@
 
 * [Powershell commandlets](https://github.com/Fr3db3rt/hello-world/wiki/commandlets)  
 
+
+* [PowerShell remoting](https://github.com/Fr3db3rt/hello-world/wiki/remoting) 
+

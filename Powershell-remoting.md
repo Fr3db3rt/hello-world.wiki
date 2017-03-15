@@ -12,7 +12,6 @@
     - creates a firewall rule that allows incoming connections.  
 * The -Force part of the command tells PowerShell to perform these actions without prompting you for each step.  
 
-
 ### On both computers configure the TrustedHosts setting:
 
 `Set-Item wsman:\localhost\client\trustedhosts *`  
@@ -41,11 +40,33 @@
     If the command fails, you’ll see an error message instead.  
 
 
-## Access full PowerShell sessions on remote Windows systems.  
+***
+
+#### Access full PowerShell sessions on remote Windows systems.  
 
 `Enter-PSSession -ComputerName COMPUTER`
 
     - It’s similar to SSH for accessing remote terminals on other operating systems.  
+
+
+***
+
+#### Executing a Remote Command  
+
+* To run a command on the remote system, use the Invoke-Command cmdlet.  
+
+`Invoke-Command -ComputerName COMPUTER -ScriptBlock { COMMAND } -credential USERNAME`
+
+    - COMPUTER represents the computer’s name
+    - COMMAND is the command you want to run
+    - USERNAME is the username you want to run the command as on the remote computer  
+    - You’ll be prompted to enter a password for the username.
+
+* For example, to view the contents of the C:\ directory on a remote computer named Monolith as the user Chris, we could use the following command:
+
+`Invoke-Command -ComputerName Monolith -ScriptBlock { Get-ChildItem C:\ } -credential chris`
+
+***
 
 * [PowerShell remoting-troubleshooting](https://github.com/Fr3db3rt/hello-world/wiki/remoting-troubleshooting) 
 

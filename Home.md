@@ -7,7 +7,7 @@
 * [Powershell commands repository](https://github.com/Fr3db3rt/hello-world/wiki/repository)  
 
 
-* [Powershell commandlets](https://github.com/Fr3db3rt/hello-world/wiki/commandlets)  
+* [Powershell commandlets](https://github.com/Fr3db3rt/hello-world/wiki/Powershell-commandlets)  
 
 
 * [PowerShell remoting](https://github.com/Fr3db3rt/hello-world/wiki/remoting) 

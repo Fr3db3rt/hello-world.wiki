@@ -1,5 +1,4 @@
-* [Powershell commandlets](https://github.com/Fr3db3rt/hello-world/wiki/commandlets)  
-
+# Powershell commandlets
 
     Win32_Product -serverName $env:computername -displayName 'zip'  
 

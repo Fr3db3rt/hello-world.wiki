@@ -4,7 +4,7 @@
 
 ### Overview
 
-* [Powershell commands repository](https://github.com/Fr3db3rt/hello-world/wiki/Powershell repository)  
+* [Powershell commands repository](https://github.com/Fr3db3rt/hello-world/wiki/Powershell%20repository)  
 
 
 * [Powershell commandlets](https://github.com/Fr3db3rt/hello-world/wiki/Powershell-commandlets)  

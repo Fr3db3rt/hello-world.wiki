@@ -23,7 +23,7 @@
 
 ### TrustedHosts hinzufügen (-Concatenate)
 
-`Set-Item WSMan:\localhost\Client\TrustedHosts -Value sv-2012-core -Concatenate`
-or
+`Set-Item WSMan:\localhost\Client\TrustedHosts -Value sv-2012-core -Concatenate`  
+or  
 `Set-Item WSMan:\localhost\Client\TrustedHosts -Value *`  
 

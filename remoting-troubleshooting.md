@@ -1,5 +1,7 @@
 # Troubleshoot Powershell Remoting
 
+## Check Proxy settings!!!
+
 ## TrustedHosts abfragen
 
 `C:\windows\system32>winrm get winrm/config`  

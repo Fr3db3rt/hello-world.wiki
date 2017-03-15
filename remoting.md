@@ -40,3 +40,5 @@
     If the command completes successfully, you’ll see information about the remote computer’s WinRM service in the window.  
     If the command fails, you’ll see an error message instead.  
 
+* [PowerShell remoting-troubleshooting](https://github.com/Fr3db3rt/hello-world/wiki/remoting-troubleshooting) 
+

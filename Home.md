@@ -11,4 +11,5 @@
 
 
 * [PowerShell remoting](https://github.com/Fr3db3rt/hello-world/wiki/remoting) 
+* [PowerShell remoting-troubleshooting](https://github.com/Fr3db3rt/hello-world/wiki/remoting-troubleshooting) 
 

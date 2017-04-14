@@ -4,11 +4,12 @@
 
 ### Overview
 
+* [Windows PowerShell Tips (TechNet)](https://technet.microsoft.com/en-us/library/ee692948.aspx)
+* * [Windows PowerShell Tips (TechNet)](https://technet.microsoft.com/en-us/library/ee692948.aspx)
+
 * [Powershell commands repository](https://github.com/Fr3db3rt/hello-world/wiki/Powershell%20repository)  
 
-
 * [Powershell commandlets](https://github.com/Fr3db3rt/hello-world/wiki/Powershell-commandlets)  
-
 
 * [PowerShell remoting](https://github.com/Fr3db3rt/hello-world/wiki/Powershell-remoting) 
 * [PowerShell remoting-troubleshooting](https://github.com/Fr3db3rt/hello-world/wiki/remoting-troubleshooting) 

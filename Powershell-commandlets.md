@@ -2,9 +2,14 @@
 
 ---
 
-* ### wait for key-press
+* **wait for key-press**
 #
-    Write-Host -NoNewLine 'Press any key to continue...';
-    $null = $Host.UI.RawUI.ReadKey('NoEcho,IncludeKeyDown');
+    Read-Host -Prompt "Press Enter to continue"
+
+or
+
+    cmd /c pause | out-null
+
+
 
 ---

@@ -1,1 +1,1 @@
-# Fr3db3rt/hello-world Wiki  
+Fr3db3rt/hello-world Wiki

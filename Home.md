@@ -1,6 +1,6 @@
 # Welcome to the hello-world wiki!
 
-## Follow the links or [continue here for non-ps links](http://...)
+## Follow the links or [continue here for non-ps links](https://github.com/Fr3db3rt/hello-world/wiki/SysAdmin-Homepage)
 
 ### Overview
 

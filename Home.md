@@ -9,18 +9,18 @@
 * * [WPT: Displaying a Message in the Notification Area](https://technet.microsoft.com/en-us/library/ff730952.aspx)
 * * [WPT: Write-Progress](https://technet.microsoft.com/en-us/library/ff730943.aspx)
 
-* [Some cmdlets] https://technet.microsoft.com/de-de/library/ee332526.aspx
-Datum und Uhrzeit 
-Dateien und Ordner 
-Hilfe und Informationen 
-Speichern und Importieren von Daten 
-Skripting-Techniken 
-Skripts und Anwendungen 
-Sicherheit und Sicherheitsbeschreibungen 
-Systemverwaltungsaufgaben 
-Aliase in Windows PowerShell 
-Laufwerke und Namespaces in Windows PowerShell 
-Sitzungen in Windows PowerShell 
+* [Some cmdlets](https://technet.microsoft.com/de-de/library/ee332526.aspx)
+>Datum und Uhrzeit  
+Dateien und Ordner  
+Hilfe und Informationen  
+Speichern und Importieren von Daten  
+Skripting-Techniken  
+Skripts und Anwendungen  
+Sicherheit und Sicherheitsbeschreibungen  
+Systemverwaltungsaufgaben  
+Aliase in Windows PowerShell  
+Laufwerke und Namespaces in Windows PowerShell  
+Sitzungen in Windows PowerShell  
 
 * [Powershell commands repository](https://github.com/Fr3db3rt/hello-world/wiki/Powershell%20repository)  
 

@@ -1,6 +1,6 @@
 # Welcome to the hello-world wiki!
 
-## Follow the links
+## Follow the links or [continue here for non-ps links](http://...)
 
 ### Overview
 

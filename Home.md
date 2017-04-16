@@ -30,4 +30,13 @@ Sitzungen in Windows PowerShell
 ---
 ### Links
 * [https://www.dotnetperls.com/s#windows~top!](https://www.dotnetperls.com/s#windows~top!)  
+* [https://bytecookie.wordpress.com/2011/07/17/gui-creation-with-powershell-the-basics/](https://bytecookie.wordpress.com/2011/07/17/gui-creation-with-powershell-the-basics/)  
+* [https://bytecookie.wordpress.com/2011/12/28/gui-creation-with-powershell-part-2-the-notify-icon-or-how-to-make-your-own-hdd-health-monitor/](https://bytecookie.wordpress.com/2011/12/28/gui-creation-with-powershell-part-2-the-notify-icon-or-how-to-make-your-own-hdd-health-monitor/)  
+* [https://blogs.technet.microsoft.com/stephap/2012/04/23/building-forms-with-powershell-part-1-the-form/](https://blogs.technet.microsoft.com/stephap/2012/04/23/building-forms-with-powershell-part-1-the-form/)  
+* [https://www.script-example.com/Powershell-GUI](https://www.script-example.com/Powershell-GUI)  
+* [https://technet.microsoft.com/en-us/library/ff730941.aspx](https://technet.microsoft.com/en-us/library/ff730941.aspx)  
+* [https://blogs.technet.microsoft.com/stephap/2012/04/23/building-forms-with-powershell-part-1-the-form/](https://blogs.technet.microsoft.com/stephap/2012/04/23/building-forms-with-powershell-part-1-the-form/)  
+* [https://msdn.microsoft.com/de-de/powershell/scripting/getting-started/cookbooks/creating-a-custom-input-box](https://msdn.microsoft.com/de-de/powershell/scripting/getting-started/cookbooks/creating-a-custom-input-box)    
+* [
+
 

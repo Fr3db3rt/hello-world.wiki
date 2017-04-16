@@ -29,5 +29,5 @@ Sitzungen in Windows PowerShell
 * [PowerShell colors](https://github.com/Fr3db3rt/hello-world/wiki/PowerShell%20colors)  
 ---
 ### Links
-* [](https://www.dotnetperls.com/s#windows~top!)  
+* [https://www.dotnetperls.com/s#windows~top!](https://www.dotnetperls.com/s#windows~top!)  
 

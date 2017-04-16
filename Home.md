@@ -23,11 +23,11 @@ Laufwerke und Namespaces in Windows PowerShell
 Sitzungen in Windows PowerShell  
 
 * [Powershell commands repository](https://github.com/Fr3db3rt/hello-world/wiki/Powershell%20repository)  
-
 * [Powershell cmdlets](https://github.com/Fr3db3rt/hello-world/wiki/Powershell-commandlets)  
-
 * [PowerShell remoting](https://github.com/Fr3db3rt/hello-world/wiki/Powershell-remoting) 
 * [PowerShell remoting-troubleshooting](https://github.com/Fr3db3rt/hello-world/wiki/remoting-troubleshooting) 
-
 * [PowerShell colors](https://github.com/Fr3db3rt/hello-world/wiki/PowerShell%20colors)  
+---
+### Links
+* [](https://www.dotnetperls.com/s#windows~top!)  
 

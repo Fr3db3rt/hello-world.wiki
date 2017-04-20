@@ -17,29 +17,19 @@ The Version parameter can be assigned the values 1.0, 2.0 or latest. However, Se
     Get-Help Set-StrictMode -detailed
 ---
 
-* You can wrap powershell code
+You can wrap powershell code
 
-    test1
-    test2
-    test3
+    REM <\#
+    copy %0 %0.ps1
+    PowerShell.exe -ExecutionPolicy Unrestricted -NoProfile -Command "&{Set-Alias REM Write-Host; .\%0.ps1}"
+    del %0.ps1
+    exit
+    REM #>
 
-
-    REM <\#  
-    copy %0 %0.ps1  
-    PowerShell.exe -ExecutionPolicy Unrestricted -NoProfile -Command "&{Set-Alias REM Write-Host; .\%0.ps1}"  
-
-
-
-
-
-    `del %0.ps1`  
-    `exit`  
-    `REM #>`  
-    ` `  
-    `### Your PowerShell script goes below here.`  
-    `### I've put a couple of lines as an example ...`  
-    `ls | sort length -desc | select -first 5 | ft`  
-    `ps | sort ws -desc | select -first 10 | ft`  
+    ### Your PowerShell script goes below here.
+    ### I've put a couple of lines as an example ...
+    ls | sort length -desc | select -first 5 | ft
+    ps | sort ws -desc | select -first 10 | ft
 
 ---
 

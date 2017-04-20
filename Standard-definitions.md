@@ -18,17 +18,17 @@ The Version parameter can be assigned the values 1.0, 2.0 or latest. However, Se
 ---
 * You can _wrap_ powershell code  
 
-    REM <#
-    copy %0 %0.ps1
-    PowerShell.exe -ExecutionPolicy Unrestricted -NoProfile -Command "&{Set-Alias REM Write-Host; .\%0.ps1}"
-    del %0.ps1
-    exit
-    REM #>
-    
-    `### Your PowerShell script goes below here.`
-    `### I've put a couple of lines as an example ...`
-    ls | sort length -desc | select -first 5 | ft
-    ps | sort ws -desc | select -first 10 | ft
+    `REM <#`  
+    `copy %0 %0.ps1`  
+    `PowerShell.exe -ExecutionPolicy Unrestricted -NoProfile -Command "&{Set-Alias REM Write-Host; .\%0.ps1}"`  
+    `del %0.ps1`  
+    `exit`  
+    `REM #>`  
+    ` `  
+    `### Your PowerShell script goes below here.`  
+    `### I've put a couple of lines as an example ...`  
+    `ls | sort length -desc | select -first 5 | ft`  
+    `ps | sort ws -desc | select -first 10 | ft`  
 
 ---
 

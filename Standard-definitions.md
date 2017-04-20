@@ -17,7 +17,7 @@ The Version parameter can be assigned the values 1.0, 2.0 or latest. However, Se
     Get-Help Set-StrictMode -detailed
 ---
 
-* You can _wrap_ powershell code  
+* You can wrap powershell code
 
     test1
     test2

@@ -17,7 +17,7 @@ The Version parameter can be assigned the values 1.0, 2.0 or latest. However, Se
     Get-Help Set-StrictMode -detailed
 ---
 
-You can wrap powershell code
+* You can wrap powershell code
 
     REM <#
     copy %0 %0.ps1

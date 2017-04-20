@@ -16,7 +16,13 @@ The Version parameter can be assigned the values 1.0, 2.0 or latest. However, Se
 
     Get-Help Set-StrictMode -detailed
 ---
+
 * You can _wrap_ powershell code  
+
+    test1  
+    test2  
+    test3  
+
 
     REM <#  
     copy %0 %0.ps1  

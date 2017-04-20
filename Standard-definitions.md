@@ -13,10 +13,11 @@ Some syntax errors produce unexpected results in PowerShell but do not raise an 
     Set-StrictMode -Version latest
 
 The Version parameter can be assigned the values 1.0, 2.0 or latest. However, Set-StrictMode and Get-StrictMode are not suppprted in PowerShell V1. For details check the help by entering the following at a PowerShell prompt:  
-__
+
     Get-Help Set-StrictMode -detailed
 ---
 * You can _wrap_ powershell code  
+
     REM <#
     copy %0 %0.ps1
     PowerShell.exe -ExecutionPolicy Unrestricted -NoProfile -Command "&{Set-Alias REM Write-Host; .\%0.ps1}"

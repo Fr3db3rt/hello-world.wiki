@@ -3,6 +3,7 @@
 ## Follow the links or [continue here for non-ps links](https://github.com/Fr3db3rt/hello-world/wiki/SysAdmin-Homepage)
 
 ### Overview
+* [www.gitbook.com/.../veeam-backup-replication-best-practices/details](https://www.gitbook.com/book/veeam/veeam-backup-replication-best-practices/details)
 * [Standard definitions to be set](https://github.com/Fr3db3rt/hello-world/wiki/Standard-definitions)
 * [Windows PowerShell Tips (TechNet)](https://technet.microsoft.com/en-us/library/ee692948.aspx)
 * * [WPT: Pausing a Script](https://technet.microsoft.com/en-us/library/ff730938.aspx)

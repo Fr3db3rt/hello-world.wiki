@@ -24,7 +24,7 @@ The Version parameter can be assigned the values 1.0, 2.0 or latest. However, Se
     test3
 
 
-    REM <#  
+    REM <\#  
     copy %0 %0.ps1  
     PowerShell.exe -ExecutionPolicy Unrestricted -NoProfile -Command "&{Set-Alias REM Write-Host; .\%0.ps1}"  
 

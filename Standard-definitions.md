@@ -17,14 +17,14 @@ The Version parameter can be assigned the values 1.0, 2.0 or latest. However, Se
     Get-Help Set-StrictMode -detailed
 ---
 
-* You can wrap powershell code
+### You can wrap powershell code
 
-    REM <\#
+    REM <#
     copy %0 %0.ps1
     PowerShell.exe -ExecutionPolicy Unrestricted -NoProfile -Command "&{Set-Alias REM Write-Host; .\%0.ps1}"
     del %0.ps1
     exit
-    REM #\>
+    REM #>
 
     ### Your PowerShell script goes below here.
     ### I've put a couple of lines as an example ...

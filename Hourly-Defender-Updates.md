@@ -1,8 +1,8 @@
 # Hourly Defender Updates
 
-Unbeaufsichtigtes Windows Update sollte abgeschaltet sein.
+* Unbeaufsichtigtes Windows Update sollte bei Windows Server 2016 mit HyperV abgeschaltet sein.
 
-Die Defenderupdates sollten aber einmal die Stunde über die Aufgabenplanung durchgeführt werden.
+* Die Defenderupdates sollten aber einmal die Stunde über die Aufgabenplanung durchgeführt werden.
 
 
 Als Programm:

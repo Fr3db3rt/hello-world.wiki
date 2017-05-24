@@ -2,8 +2,8 @@
 ---
 * Use PowerShell to Find Installed Hotfixes
 
-    Get-Hotfix
+    `Get-Hotfix`
 
-    Get-HotFix | where InstalledOn -ge ([datetime]”11/1/2013″)
+    `Get-HotFix | where InstalledOn -ge ([datetime]”11/1/2013″)`
 
 ---

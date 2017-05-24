@@ -1,11 +1,10 @@
 # Hourly Defender Updates
 
-* Unbeaufsichtigtes Windows Update sollte bei Windows Server 2016 mit HyperV abgeschaltet sein.
+* Unattended Windows Updates should be turned off on Windows Server 2016 HyperV Systems. 
 
-* Die Defenderupdates sollten aber einmal die Stunde über die Aufgabenplanung durchgeführt werden.
+* However, Defender Updates should continue once an hour with scheduled tasks.
 
-
-Als Programm:
-„C:\Program Files\Windows Defender\MpCmdRun.exe“
-mit dem Parameter:
+Program:
+"C:\Program Files\Windows Defender\MpCmdRun.exe"
+with parameter:
 -signatureUpdate

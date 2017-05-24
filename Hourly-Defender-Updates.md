@@ -5,6 +5,6 @@
 * However, Defender Updates should continue once an hour with scheduled tasks.
 
 Program:
-"C:\Program Files\Windows Defender\MpCmdRun.exe"
-with parameter:
--signatureUpdate
+"C:\Program Files\Windows Defender\MpCmdRun.exe" -signatureUpdate
+
+---

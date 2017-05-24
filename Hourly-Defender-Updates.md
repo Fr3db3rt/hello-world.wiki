@@ -1,7 +1,9 @@
+# Hourly Defender Updates
 
-Hi,
+Unbeaufsichtigtes Windows Update sollte abgeschaltet sein.
 
-habe Windows Update bei meinen Testservern auch abgeschaltet mache aber die Defenderupdates einmal die Stunde über die Aufgabenplanung.
+Die Defenderupdates sollten aber einmal die Stunde über die Aufgabenplanung durchgeführt werden.
+
 
 Als Programm:
 „C:\Program Files\Windows Defender\MpCmdRun.exe“

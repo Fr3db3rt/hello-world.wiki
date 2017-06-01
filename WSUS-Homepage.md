@@ -15,7 +15,7 @@ When the Software Update Point is installed on a remote site system server, the 
 
 ---
 
-1. a. Install KB2734608 if it's missing.
+2. a) Install KB2734608 if it's missing.
 https://support.microsoft.com/en-us/help/2734608/an-update-for-windows-server-update-services-3.0-service-pack-2-is-available-kb2734608
 Notes
 Update 2720211 is included in this update and strengthens the WSUS communication channels.

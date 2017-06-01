@@ -15,3 +15,9 @@ When the Software Update Point is installed on a remote site system server, the 
 
 ---
 
+1a. Install KB2734608 if it's missing.
+https://support.microsoft.com/en-us/help/2734608/an-update-for-windows-server-update-services-3.0-service-pack-2-is-available-kb2734608
+Notes
+Update 2720211 is included in this update and strengthens the WSUS communication channels.
+The Windows Update Agent (WUA) on computers that are managed by this WSUS server will be automatically upgraded as needed after you apply this update. 
+WSUS must be in a known, good working state for this update to work. If WSUS is configured to synchronize updates from Microsoft Update, make sure that WSUS can synchronize updates. And, clients must be able to communicate with the WSUS server. 

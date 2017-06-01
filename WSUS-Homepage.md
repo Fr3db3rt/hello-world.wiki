@@ -4,9 +4,8 @@
 
 ---
 
-1. Verify that KB.... is installed on the WSUS server. 
-You can verify this with
-* the Powershell command `Get-Hotfix KB...`
+1. Verify that KB.... is installed on the WSUS server.  
+You can verify this with the Powershell command `Get-Hotfix KB...`
 2. Check server version at the WSUS console Servername -> Overview -> Connection -> Server Version. 
 Make sure the version is 6.3.9600.18394 or later.
 3. If the WSUS Administration console is also installed on another server, KBs needs to be installed on the WSUS Administration console as well.
